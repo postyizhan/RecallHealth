@@ -1,0 +1,17 @@
+[
+{
+  "modid": "recallhealth",
+  "name": "RecallHealth",
+  "description": "Stores player health data on world exit and reloads it when rejoining. Automatically saves and restores player health values.",
+  "version": "1.0.0",
+  "mcversion": "1.6.4",
+  "url": "https://github.com/postyizhan/RecallHealth",
+  "updateUrl": "",
+  "authors": ["postyizhan"],
+  "credits": "Created for Minecraft 1.6.4",
+  "logoFile": "",
+  "screenshots": [],
+  "parent": "",
+  "dependencies": []
+}
+]
